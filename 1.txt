@@ -1,0 +1,76 @@
+[WARNING]  Parameter 'compilerVersion' (user property 'maven.compiler.compilerVersion') is deprecated: This parameter is no longer evaluated by the underlying compilers, instead the actual version of the javac binary is automatically retrieved.
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 11 source files with javac [debug parameters release 17] to target\classes
+[INFO] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java: C:\Users\asus\IdeaProjects\helloserver\src\main\java\com\stu\helloserver\service\impl\UserServiceImpl.java使用了未经检查或不安全的操作。
+[INFO] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java: 有关详细信息, 请使用 -Xlint:unchecked 重新编译。
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[24,46] 找不到符号
+  符号:   方法 getUsername()
+  位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[24,20] 方法引用无效
+  找不到符号
+    符号:   方法 getUsername()
+    位置: 类 com.stu.helloserver.entity.User
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[33,33] 找不到符号
+  符号:   方法 getUsername()
+  位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[34,33] 找不到符号
+  符号:   方法 getPassword()
+  位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[44,46] 找不到符号
+  符号:   方法 getUsername()
+  位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[44,20] 方法引用无效
+  找不到符号
+    符号:   方法 getUsername()
+    位置: 类 com.stu.helloserver.entity.User
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[51,18] 找不到符号
+  符号:   方法 getPassword()
+  位置: 类型为com.stu.helloserver.entity.User的变量 user
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[51,47] 找不到符号
+  符号:   方法 getPassword()
+  位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
+[INFO] 8 errors 
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  22.902 s
+[INFO] Finished at: 2026-03-26T18:06:59+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project helloserver: Compilation failure: Compilation failure: 
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[24,46] 找不到符号
+[ERROR]   符号:   方法 getUsername()
+[ERROR]   位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[24,20] 方法引用无效
+[ERROR]   找不到符号
+[ERROR]     符号:   方法 getUsername()
+[ERROR]     位置: 类 com.stu.helloserver.entity.User
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[33,33] 找不到符号
+[ERROR]   符号:   方法 getUsername()
+[ERROR]   位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[34,33] 找不到符号
+[ERROR]   符号:   方法 getPassword()
+[ERROR]   位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[44,46] 找不到符号
+[ERROR]   符号:   方法 getUsername()
+[ERROR]   位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[44,20] 方法引用无效
+[ERROR]   找不到符号
+[ERROR]     符号:   方法 getUsername()
+[ERROR]     位置: 类 com.stu.helloserver.entity.User
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[51,18] 找不到符号
+[ERROR]   符号:   方法 getPassword()
+[ERROR]   位置: 类型为com.stu.helloserver.entity.User的变量 user
+[ERROR] /C:/Users/asus/IdeaProjects/helloserver/src/main/java/com/stu/helloserver/service/impl/UserServiceImpl.java:[51,47] 找不到符号
+[ERROR]   符号:   方法 getPassword()
+[ERROR]   位置: 类型为com.stu.helloserver.dto.UserDTO的变量 userDTO
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
