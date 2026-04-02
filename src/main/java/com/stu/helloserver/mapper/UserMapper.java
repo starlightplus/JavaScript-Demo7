@@ -6,5 +6,5 @@ import org.apache.ibatis.annotations.Mapper;
 
 @Mapper
 public interface UserMapper extends BaseMapper<User> {
-    // 无需写SQL，MyBatis-Plus提供基础CRUD
+    // 继承 BaseMapper 后，常用 CRUD 方法都有了，无需额外写 SQL
 }

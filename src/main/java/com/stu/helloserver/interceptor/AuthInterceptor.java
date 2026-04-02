@@ -11,14 +11,6 @@ public class AuthInterceptor implements HandlerInterceptor {
         // 获取请求头 token
         String token = request.getHeader("Authorization");
 
-        // 无 token 直接拦截
-        if (token == null || token.isEmpty()) {
-            response.setContentType("application/json;charset=UTF-8");
-            String errorJson = "{\"code\":401,\"msg\":\"登录凭证已缺失，请重新登录\"}";
-            response.getWriter().write(errorJson);
-            return false;
-        }
-
         // 有 token 放行
         return true;
     }
