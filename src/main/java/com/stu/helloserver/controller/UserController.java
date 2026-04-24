@@ -1,12 +1,14 @@
 package com.stu.helloserver.controller;
 
 import com.baomidou.mybatisplus.core.metadata.IPage;
+import com.stu.helloserver.VO.UserDetailVO;
 import com.stu.helloserver.common.Result;
 import com.stu.helloserver.dto.UserDTO;
 import com.stu.helloserver.entity.User;   // 确保导入 User 实体
 import com.stu.helloserver.service.UserService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
+import com.stu.helloserver.entity.UserInfo;
 
 @RestController
 @RequestMapping("/api/users")
@@ -43,5 +45,23 @@ public class UserController {
             @RequestParam(defaultValue = "1") Integer pageNum,
             @RequestParam(defaultValue = "5") Integer pageSize) {
         return userService.getUserPage(pageNum, pageSize);
+    }
+
+    @GetMapping("/{id}/detail")
+    public Result<UserDetailVO> getUserDetail(@PathVariable("id") Long userId) {
+        return userService.getUserDetail(userId);
+    }
+
+    // 更新用户扩展信息
+    @PutMapping("/{id}/detail")
+    public Result<String> updateUserInfo(@PathVariable("id") Long userId,
+                                         @RequestBody UserInfo userInfo) {
+        return userService.updateUserInfo(userId, userInfo);
+    }
+
+    // 删除用户（连带删除扩展信息）
+    @DeleteMapping("/{id}")
+    public Result<String> deleteUser(@PathVariable("id") Long userId) {
+        return userService.deleteUser(userId);
     }
 }
